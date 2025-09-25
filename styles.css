@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+:root{
+  --bg:#0b1220; --panel:#111827; --text:#e5e7eb; --muted:#9ca3af; --accent:#60a5fa;
+}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+#topbar{position:fixed;top:0;left:0;right:0;display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 12px;background:rgba(17,24,39,.8);backdrop-filter:blur(6px);z-index:5}
+.label{font-weight:600;font-size:.95rem}
+#game{display:block;margin:56px auto 0 auto;max-width:100vw;height:auto;border:1px solid #1f2937;background:radial-gradient(ellipse at center, #0f172a 0%, #0b1220 70%)}
+#controls{position:fixed;bottom:12px;left:0;right:0;display:flex;gap:12px;justify-content:center;z-index:5}
+#controls button{flex:0 0 42%;padding:14px 0;border-radius:14px;border:1px solid #2b354a;background:#101827;color:#e5e7eb;font-size:1.4rem}
+#controls button:active{transform:scale(.98)}
+#overlay{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,0,.35);text-align:center;z-index:6}
+#overlay.hidden{display:none}
+#title{font-size:2rem;letter-spacing:2px;margin-bottom:8px}
+#message{font-size:1.1rem;margin-bottom:6px}
+#sub{color:var(--muted);font-size:.95rem}

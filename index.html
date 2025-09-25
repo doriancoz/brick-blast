@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, initial-scale=1.0, user-scalable=no" />
+  <title>Brick Blaster</title>
+  <meta name="description" content="Arkanoid-style brick breaker for your phone. Works offline." />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Brick Blaster">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="topbar">
+    <div class="label">Level: <span id="levelLabel">1</span></div>
+    <div class="label">Lives: <span id="livesLabel">3</span></div>
+    <div class="label">Score: <span id="scoreLabel">0</span></div>
+    <div class="label">Best: <span id="bestLabel">0</span></div>
+  </div>
+
+  <canvas id="game" width="360" height="640"></canvas>
+
+  <div id="controls">
+    <button id="btnLeft" aria-label="Move left">◄</button>
+    <button id="btnRight" aria-label="Move right">►</button>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div id="title">BRICK BLASTER</div>
+    <div id="message">Tap to start</div>
+    <div id="sub">Drag, tap, or use ◄ ►</div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
